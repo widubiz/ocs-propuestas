@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCS Proposal · Premium Plan | Optimum Capital Services</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:#f2f5f9;color:#121e2b}
+  .bar .lang a{color:#fff;opacity:.85;text-decoration:underline;font-size:13px}
+  .bar{background:#1b3452;color:#fff;padding:10px 24px;font-size:13px;display:flex;justify-content:space-between}
+  .hide{display:none!important}
+  .qwrap{min-height:82vh;display:flex;align-items:center;justify-content:center;padding:30px 20px}
+  .qcard{background:#fff;border-radius:18px;padding:44px;max-width:620px;width:100%;margin-left:auto;margin-right:auto;box-shadow:0 10px 34px rgba(27,52,82,.1);text-align:center}
+  .qcard img{max-width:280px;margin-bottom:18px}
+  .qcard h1{font-size:28px;color:#1b3452;margin-bottom:10px}
+  .qcard h1 span{color:#cd5c3e}
+  .qcard .intro{color:#5b6b7c;margin-bottom:26px;line-height:1.65;font-size:16px}
+  .prog{display:flex;gap:6px;margin-bottom:26px}
+  .prog div{flex:1;height:6px;border-radius:4px;background:#dfe7f0}
+  .prog div.on{background:#ef8d6e}
+  .qq{font-size:20px;color:#1b3452;font-weight:700;margin-bottom:18px;text-align:left}
+  .opt{border:2px solid #d5dee9;border-radius:12px;padding:16px 18px;margin-bottom:10px;cursor:pointer;transition:.15s;text-align:left}
+  .opt:hover{border-color:#3d6995}
+  .opt h3{color:#1b3452;font-size:16px}
+  .opt p{font-size:13.5px;color:#5b6b7c;margin-top:4px}
+  .qnav{display:flex;justify-content:space-between;margin-top:20px}
+  .btn{background:#1b3452;color:#fff;border:none;border-radius:10px;padding:14px 32px;font-size:16px;font-weight:700;cursor:pointer}
+  .btn.coral{background:#cd5c3e}
+  .btn.ghost{background:none;color:#5b6b7c}
+  .btn.big{background:#ef8d6e;color:#1b3452;font-size:18px;padding:16px 52px}
+  .namein{width:100%;padding:14px;border:2px solid #d5dee9;border-radius:10px;font-size:17px;margin:6px 0 18px;text-align:center}
+  .loading{font-size:18px;color:#1b3452}
+  .spin{width:44px;height:44px;border:5px solid #dfe7f0;border-top-color:#cd5c3e;border-radius:50%;margin:0 auto 18px;animation:sp 1s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .brandbar{background:#fff;padding:16px 24px;box-shadow:0 2px 12px rgba(27,52,82,.08)}
+  .brandbar img{height:52px}
+  .brandbar .wrap{display:flex;align-items:center;justify-content:space-between}
+  .brandbar .tag{font-size:13px;color:#5b6b7c}
+  .wrap{max-width:940px;margin:0 auto;padding:0 20px}
+  .welcome{background:#fff;padding:52px 0 10px}
+  .welcome .card{background:#fff;border-left:6px solid #cd5c3e;padding:8px 0 8px 26px}
+  .welcome h1{font-size:30px;color:#1b3452;margin-bottom:14px}
+  .welcome h1 span{color:#cd5c3e}
+  .welcome p{color:#43536a;line-height:1.75;margin-bottom:12px;font-size:16px}
+  .welcome .firma{margin-top:18px;color:#1b3452;font-weight:700}
+  .welcome .firma small{display:block;font-weight:400;color:#5b6b7c}
+  section{padding:46px 0;border-bottom:1px solid #e0e7f0}
+  h2{font-size:24px;color:#1b3452;margin-bottom:6px}
+  .sub{color:#5b6b7c;margin-bottom:22px;line-height:1.6}
+  .first{background:linear-gradient(135deg,#1b3452,#3d6995);border-radius:14px;padding:34px;color:#fff}
+  .first h2{color:#fff}
+  .first h2 span{color:#ef8d6e}
+  .first p{opacity:.9;line-height:1.7;margin-bottom:14px}
+  .first ol{margin:6px 0 0 20px;opacity:.92;line-height:1.7}
+  .first ol li{margin-bottom:12px}
+  .first ol strong{color:#ef8d6e}
+  .prom{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .pcard{background:#fff;border-radius:12px;padding:24px;border-top:5px solid #cd5c3e;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .pcard h3{color:#1b3452;margin-bottom:8px;font-size:17px}
+  .pcard p{font-size:13.5px;color:#5b6b7c;line-height:1.6;font-style:italic}
+  .valor{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}
+  .vstat{background:#fff;border-radius:12px;padding:22px 12px;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .vstat .n{font-size:34px;font-weight:800;color:#cd5c3e}
+  .vstat .d{font-size:12.5px;color:#5b6b7c;margin-top:6px;line-height:1.5}
+  .flow{position:relative;margin-top:8px;padding-left:8px}
+  .flow:before{content:"";position:absolute;left:31px;top:10px;bottom:10px;width:4px;background:linear-gradient(#3d6995,#cd5c3e);border-radius:4px}
+  .fstep{position:relative;display:flex;gap:18px;margin-bottom:18px}
+  .fdot{flex:0 0 56px;width:56px;height:56px;border-radius:50%;background:#1b3452;color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center;z-index:1;box-shadow:0 4px 12px rgba(27,52,82,.25)}
+  .fstep:last-child .fdot{background:#cd5c3e}
+  .fcard{background:#fff;border-radius:12px;padding:20px 22px;flex:1;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .fcard h3{color:#1b3452;font-size:17px;margin-bottom:8px}
+  .fcard p{font-size:14px;color:#5b6b7c;line-height:1.6}
+  .fcard ul{font-size:13.5px;color:#5b6b7c;margin:8px 0 0 18px;line-height:1.65}
+  .who{font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;vertical-align:middle;margin-left:8px}
+  .who.j{background:#e6f0fa;color:#1b3452}
+  .who.t{background:#ffede5;color:#cd5c3e}
+  .fmeta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-size:13px;color:#1b3452;background:#f2f5f9;border-radius:8px;padding:10px 14px}
+  .flowfoot{text-align:center;font-size:13.5px;color:#5b6b7c;margin-top:6px}
+  .res{background:#fff;border-radius:14px;padding:30px;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .res .claim{font-size:17px;color:#1b3452;line-height:1.6;margin-top:6px}
+  .res .claim strong{color:#cd5c3e}
+  .marq{overflow:hidden;margin-top:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .mtrack{display:inline-flex;gap:16px;padding:6px 8px;animation:mscroll 36s linear infinite;white-space:nowrap}
+  .mtrack.rev{animation-direction:reverse;animation-duration:44s}
+  .marq:hover .mtrack{animation-play-state:paused}
+  @keyframes mscroll{to{transform:translateX(-50%)}}
+  .lcard{background:#fff;border:1px solid #e6ecf4;border-radius:12px;height:92px;min-width:150px;display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;box-shadow:0 3px 10px rgba(27,52,82,.08)}
+  .lcard img{max-height:64px;max-width:170px;width:auto;height:auto;object-fit:contain}
+  .inversion{background:linear-gradient(135deg,#1b3452,#3d6995);color:#fff;border-radius:14px;padding:34px}
+  .inversion h2{color:#fff}.inversion .lvl{font-size:34px;font-weight:800;color:#ef8d6e;margin:6px 0}
+  .inversion .price{font-size:46px;font-weight:800;color:#fff}
+  .inversion p{opacity:.88;line-height:1.65;margin-top:10px;max-width:640px}
+  .inversion .note{font-size:13px;opacity:.7;margin-top:12px}
+  .gpn{background:#e6f0fa;border-radius:14px;padding:30px}
+  .gpn h2{color:#1b3452}.gpn h2 span{color:#cd5c3e}
+  .gpn p{color:#43536a;line-height:1.65;margin-bottom:10px}
+  .pill{display:inline-block;background:#cd5c3e;color:#fff;font-weight:700;font-size:12.5px;padding:6px 14px;border-radius:20px;margin-bottom:12px}
+  .addon{background:#fff;border:2px dashed #3d6995;border-radius:12px;padding:22px;display:flex;gap:14px;cursor:pointer}
+  .addon.sel{border-style:solid;border-color:#cd5c3e;background:#fffdf8}
+  .addon input{margin-top:4px;transform:scale(1.3)}
+  .addon h3{color:#1b3452;font-size:17px}
+  .addon p{font-size:14px;color:#5b6b7c;line-height:1.6;margin-top:6px}
+  .gterms{background:#fdf6ef;border:1px solid #e8c9a8;border-radius:12px;padding:18px 20px;margin-top:14px;font-size:14px;color:#1b3452}
+  .gterms h4{margin:0 0 10px;font-size:15px;color:#1b3452}
+  .gterms ul{margin:0;padding-left:20px}
+  .gterms li{margin:7px 0}
+  .optline{margin-top:10px}
+  .math{background:#e6f0fa;border-radius:8px;padding:12px 16px;font-size:14px;margin-top:10px;color:#1b3452}
+  details{background:#fff;border:1px solid #d5dee9;border-radius:10px;margin-bottom:10px;padding:15px 18px}
+  summary{font-weight:600;color:#1b3452;cursor:pointer;font-size:15px}
+  details p,details ul{font-size:14px;color:#5b6b7c;margin-top:8px;line-height:1.65}
+  details ul{margin-left:18px}
+  details li{margin-bottom:6px}
+  .saber{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .saber .scard{background:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 16px rgba(27,52,82,.07);border-top:5px solid #3d6995}
+  .saber .scard.mid{border-top-color:#ef8d6e}
+  .saber .scard.last{border-top-color:#cd5c3e}
+  .saber h3{color:#1b3452;font-size:16px;margin-bottom:10px}
+  .saber ul{font-size:13.5px;color:#5b6b7c;margin-left:16px;line-height:1.65}
+  .saber li{margin-bottom:7px}
+  .sign{background:#fff;border:1px solid #d5dee9;border-radius:12px;padding:24px}
+  .sign input[type=text]{width:100%;padding:12px;border:1px solid #c2cfdd;border-radius:8px;font-size:15px;margin:8px 0 14px}
+  canvas{width:100%;height:150px;border:2px dashed #9fb2c8;border-radius:8px;background:#fafbfc;cursor:crosshair;touch-action:none}
+  .totalbar{position:sticky;bottom:0;background:#1b3452;color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .totalbar .amt{font-size:30px;font-weight:800;color:#ef8d6e}
+  footer{text-align:center;padding:26px;font-size:12.5px;color:#8a99ad;line-height:1.7}
+  @media(max-width:760px){.prom{grid-template-columns:1fr}.valor{grid-template-columns:1fr 1fr}.saber{grid-template-columns:1fr}}
+.preframe{color:#ffe1b8;font-size:16px;line-height:1.65;margin:0 0 20px}
+.risk{color:#cfe0ef;font-size:14px;line-height:1.6;margin:16px 0 0;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.commit{font-size:17px;font-weight:600;color:#1b3452;margin:0 0 8px}
+</style>
+</head>
+<body>
+<div class="bar"><span>OCS Proposal · Premium Plan</span><span class="lang"><a id="langtoggle" href="propuesta-ocs-plan-premium.html">Español</a></span></div>
+
+<!-- ============ PROPUESTA ============ -->
+<div id="prop">
+<div class="brandbar"><div class="wrap">
+  <img src="img/fcf2778ad8.png" alt="Optimum Capital Services">
+  <span class="tag">Personalized proposal · 1-888-894-2088</span>
+</div></div>
+
+<div class="welcome"><div class="wrap"><div class="card">
+  <h1><span id="pname"></span>Thank you for the opportunity to work on your project</h1>
+  <p>Based on what you shared with me during the orientation, I prepared this proposal personally for you.</p>
+  <p>For over 20 years, I've worked with hundreds of business owners, helping them develop their businesses. I know what it means to build a successful business and give your family a good quality of life — but I also know what it costs to face challenges without the right guidance: decisions paid for with lost money and time, from not knowing what to do or how to do it.</p>
+  <p>Optimum Capital Services doesn't just prepare your business plan and financial projections. Our process is designed to walk you through step by step: so you understand what starting a business truly involves, so you know financially what you're getting into, and so you have someone in your corner looking out for your interests — helping you make the best possible decisions.</p>
+  <p>This proposal goes far beyond a document: it's my commitment, and my team's, to work toward making the project you have in mind a reality.</p>
+  <div class="firma">Joe Maldonado<small>President · Widubiz LLC, DBA Optimum Capital Services</small></div>
+</div></div></div>
+
+<div class="wrap">
+
+<section>
+  <div class="first">
+    <h2>Important: before you invest a single dollar in rent, equipment, forming corporations, or <span>franchise fees</span>, start here</h2>
+    <p>Most people start their project backwards: they sign a lease or pay a franchise fee before knowing whether the numbers work. It's the most expensive way to learn. Por eso nosotros somos tu <strong>primer paso</strong>:</p>
+    <ol>
+      <li><strong>We determine viability.</strong> Based on your profile, we analyze and determine whether the business and the transaction you want to pursue are viable — before you commit your money.</li>
+      <li><strong>We build your financial projections first.</strong> Economic model, revenue channels, and budgets: rent, utilities, payroll. With this information you’ll know what you’re getting into, what the transaction will cost you, and you’ll have structure and visibility <em>antes</em> before scouting locations or spending on corporate registrations.</li>
+      <li><strong>We tell you what to do, how to do it, and when to do it</strong> — and we support you so you do it right.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>Our promise</h2>
+  <p class="sub">Three commitments we make to you from day one:</p>
+  <div class="prom">
+    <div class="pcard"><h3>🗣️ We talk straight</h3><p>"We won’t sugarcoat anything. We tell you things as they are. We don’t want you wasting time or money."</p></div>
+    <div class="pcard"><h3>🔍 We look for alternatives</h3><p>"We know nobody has a perfect case. We explore every option that fits your profile and needs."</p></div>
+    <div class="pcard"><h3>🛡️ We protect your interests</h3><p>"We become your mentors and advisors with a single goal: helping you make the right decisions."</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Our value proposition</h2>
+  <p class="sub">Why banks take an OCS-prepared case seriously:</p>
+  <div class="valor">
+    <div class="vstat"><div class="n">+20</div><div class="d">Years of experience in commercial transactions</div></div>
+    <div class="vstat"><div class="n">90%</div><div class="d">Of the cases we’ve handled are approved</div></div>
+    <div class="vstat"><div class="n">20+</div><div class="d">Franchise brands served in PR and the U.S.</div></div>
+    <div class="vstat"><div class="n">PR+US</div><div class="d">Relationships with banks, credit unions, and private investors</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>How we work: your step-by-step plan</h2>
+  <p class="sub">This is exactly what happens from the moment you sign until your case is ready for the bank. No mysteries.</p>
+  <div class="flow">
+    <div class="fstep">
+      <div class="fdot">1</div>
+      <div class="fcard"><h3>🤝 Onboarding and initial interview <span class="who t">Together</span></h3>
+      <p>Two Zoom meetings: <strong>onboarding</strong> (45 min – 1 hr: tools, documents, access) and <strong>initial interview</strong> (1 – 2 hrs: getting to know your project and your expectations).</p>
+      <ul><li>Business questionnaire</li><li>Google Drive access, private WhatsApp group, Customer Portal, and meeting recordings</li></ul>
+      <div class="fmeta"><span>📦 <strong>You receive:</strong> all your access credentials + work plan</span><span>⏱️ Week 1</span></div></div>
+    </div>
+    <div class="fstep">
+      <div class="fdot">2</div>
+      <div class="fcard"><h3>📊 Financial projections <span class="who j">Joe</span></h3>
+      <p>3-year financial projections with financial assumptions (in English). Up to 3 revisions, with a weekly progress report by email and WhatsApp.</p>
+      <div class="fmeta"><span>📦 <strong>You receive:</strong> projections (PDF) + assumptions (Word)</span><span>⏱️ 15–30 days</span></div></div>
+    </div>
+    <div class="fstep">
+      <div class="fdot">3</div>
+      <div class="fcard"><h3>✍️ Business plan development <span class="who j">Joe</span></h3>
+      <p>60–80-page draft: executive summary, operational and administrative structure, products and services, market analysis, marketing and sales, recruiting, contingency plan. Up to 2 revisions, with weekly reports.</p>
+      <div class="fmeta"><span>📦 <strong>You receive:</strong> draft for your review</span><span>⏱️ 30 days</span></div></div>
+    </div>
+    <div class="fstep">
+      <div class="fdot">4</div>
+      <div class="fcard"><h3>✅ Final delivery <span class="who t">Together</span></h3>
+      <p>We review the plan with you and deliver it in 100% editable digital format, provided you have no outstanding balances.</p>
+      <div class="fmeta"><span>📦 <strong>You receive:</strong> plan (Word) + projections (PDF) by email</span><span>⏱️ 4–8 weeks total</span></div></div>
+    </div>
+  </div>
+  <p class="flowfoot">🔵 Handled by Joe &nbsp;·&nbsp; 🟠 You handle it &nbsp;·&nbsp; 🟢 We do it together &nbsp;—&nbsp; you’ll always know which step your project is on.</p>
+</section>
+
+<section>
+  <h2>Our results</h2>
+  <p class="sub">Over 20 years preparing cases banks take seriously.</p>
+  <div class="res">
+    <div class="claim">El <strong>90% of our cases are backed by local banks.</strong> These are some of the brands and businesses we’ve supported:</div>
+    <div class="marq"><div class="mtrack"><span class="lcard"><img src="img/6d8b42dd77.jpeg" alt="nissan"></span><span class="lcard"><img src="img/f8a1340868.jpeg" alt="kia"></span><span class="lcard"><img src="img/6477dde0e1.jpeg" alt="marcos-pizza"></span><span class="lcard"><img src="img/73cdbae379.jpeg" alt="taco-maker"></span><span class="lcard"><img src="img/e6b30bcc0e.jpeg" alt="juan-valdez"></span><span class="lcard"><img src="img/3e47c777b7.jpeg" alt="wahlburgers"></span><span class="lcard"><img src="img/0e3ba69ffc.jpeg" alt="mercy-corps"></span><span class="lcard"><img src="img/7ed09bd337.jpeg" alt="foundation-pr"></span><span class="lcard"><img src="img/1622294d88.jpeg" alt="tasty-lemon"></span><span class="lcard"><img src="img/6d8b42dd77.jpeg" alt="nissan"></span><span class="lcard"><img src="img/f8a1340868.jpeg" alt="kia"></span><span class="lcard"><img src="img/6477dde0e1.jpeg" alt="marcos-pizza"></span><span class="lcard"><img src="img/73cdbae379.jpeg" alt="taco-maker"></span><span class="lcard"><img src="img/e6b30bcc0e.jpeg" alt="juan-valdez"></span><span class="lcard"><img src="img/3e47c777b7.jpeg" alt="wahlburgers"></span><span class="lcard"><img src="img/0e3ba69ffc.jpeg" alt="mercy-corps"></span><span class="lcard"><img src="img/7ed09bd337.jpeg" alt="foundation-pr"></span><span class="lcard"><img src="img/1622294d88.jpeg" alt="tasty-lemon"></span></div></div>
+    <div class="marq"><div class="mtrack rev"><span class="lcard"><img src="img/a8efc431fc.jpeg" alt="wings-fries"></span><span class="lcard"><img src="img/5e3368b20d.jpeg" alt="sabor-frappe"></span><span class="lcard"><img src="img/445aff02b0.jpeg" alt="tostao"></span><span class="lcard"><img src="img/98cfe02428.jpeg" alt="acai-express"></span><span class="lcard"><img src="img/22c72d8992.jpeg" alt="motor-ambar"></span><span class="lcard"><img src="img/ca91a9d0e2.jpeg" alt="paletados"></span><span class="lcard"><img src="img/7b9ea318f1.jpeg" alt="la-pachanga"></span><span class="lcard"><img src="img/a13204d1eb.jpeg" alt="antoninos"></span><span class="lcard"><img src="img/a8efc431fc.jpeg" alt="wings-fries"></span><span class="lcard"><img src="img/5e3368b20d.jpeg" alt="sabor-frappe"></span><span class="lcard"><img src="img/445aff02b0.jpeg" alt="tostao"></span><span class="lcard"><img src="img/98cfe02428.jpeg" alt="acai-express"></span><span class="lcard"><img src="img/22c72d8992.jpeg" alt="motor-ambar"></span><span class="lcard"><img src="img/ca91a9d0e2.jpeg" alt="paletados"></span><span class="lcard"><img src="img/7b9ea318f1.jpeg" alt="la-pachanga"></span><span class="lcard"><img src="img/a13204d1eb.jpeg" alt="antoninos"></span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="inversion">
+    <h2 style="color:#fff">Your investment</h2>
+    <p class="preframe">Before the number, an honest question: what does a poorly presented case cost? Three to six months waiting on the bank’s answer — only to start over from zero. This investment is what prevents that.</p>
+    <div class="lvl" id="lnivel">Premium Plan</div>
+    <div class="price" id="lprecio">$5,500</div>
+    <p id="lwhy">For sophisticated or higher-complexity projects that require deeper analysis and detailed financial projections.</p>
+    <p class="note">Single payment by credit card at signing. Non-refundable.</p>
+    <p class="risk">And you have an uncommon protection: if within the first 8 to 10 hours of the project we determine your case isn’t viable, we refund the difference, per the terms of the agreement.</p>
+  </div>
+</section>
+
+<section>
+  <div class="gpn">
+    <span class="pill">INCLUDED IN YOUR PROPOSAL</span>
+    <img src="img/optimum-360-logo.png" alt="Optimum 360" style="height:64px;width:auto;max-width:100%;display:block;margin-bottom:14px">
+    <h2>Optimum <span>360</span></h2>
+    <p><strong>What is it?</strong> Optimum 360 is your private client portal: the workspace where your case lives. There you track your project’s progress, upload and receive your documents securely, see your tasks and next steps, communicate directly with our team, and receive your business plan and projections.</p>
+    <p><strong>When you sign your contract, you receive your Optimum 360 access.</strong></p>
+    <img src="img/guia-para-negocios-logo.png" alt="Guía para Negocios" style="height:64px;width:auto;max-width:100%;display:block;margin:26px 0 6px">
+    <h2 style="margin-top:8px">Guía para <span>Negocios</span></h2>
+    <p><strong>What is it?</strong> Guía para Negocios is Optimum’s educational and coaching membership: practical training, templates, tutorials, and community to help you make sound decisions while developing your business.</p>
+    <p><strong>And you get it FREE starting now:</strong> no need to wait until you sign — your Guía para Negocios access is at no cost from today, so you can start learning while we prepare your case.</p>
+    <p><strong>What’s the difference?</strong> Guía para Negocios is your school: education, templates, and community to help you decide with confidence. Optimum 360 is your work office: the private portal where our team works your case with you, document by document, all the way to filing.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Optional: Commercial Filing Support</h2>
+  <p class="sub">Want us to go to the bank for you? We file your case and stay with you through closing. <em>Requires a separate agreement.</em></p>
+  <div class="addon" id="gestoria" onclick="togG()">
+    <input type="checkbox" id="gchk" onclick="event.stopPropagation();togG()">
+    <div><h3>Yes, I want OCS to handle my Commercial Filing Support</h3>
+    <p>Case analysis, package preparation, filing with capital sources, and follow-up through determination.</p>
+    <p class="optline"><strong>100% optional.</strong> You don\u2019t have to add this: you can file your case on your own or with your preferred bank.</p>
+    <p class="optline"><strong>$2,500 retainer \u2014 not charged today.</strong> It\u2019s due when we deliver your final business plan.</p>
+    <div class="math"><strong>The retainer is credited against the success fee.</strong> E.g.: $5,000 success fee − $2,500 = <strong>$2,500 balance</strong> upon approval.</div></div>
+  </div>
+<div class="gterms">
+    <h4>Commercial Filing Support — terms to read before checking the box</h4>
+    <ul>
+      <li><strong>100% optional.</strong> Checking the box does <strong>not</strong> obligate you today: it only tells us you want us to handle the filing of your case.</li>
+      <li><strong>$2,500 retainer — not charged today.</strong> It's due when we deliver your final business plan.</li>
+      <li>The retainer <strong>is credited against the success fee</strong>. Example: $5,000 success fee − $2,500 = $2,500 balance due at approval.</li>
+      <li><strong>Success fee on the approved amount:</strong> 3% ($100,000–$500,000) · 2% ($500,000–$1,000,000) · 1% (over $1,000,000). Due at closing/disbursement.</li>
+      <li>Requires a <strong>separate Commercial Filing Support agreement</strong>, which you'll sign before we file your case.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Service terms and conditions</h2>
+  <p class="sub">These are the terms of the <strong>Business Plan, Financial Projections, and Consulting Services Agreement</strong> of Widubiz LLC, DBA Optimum Capital Services, presented here for your review before signing. By signing and paying, you accept this agreement in its entirety.</p>
+  <details><summary>1 · Fees and payment methods</summary>
+    <ul><li>Single fee payable upon signing the agreement. This payment <strong>is non-refundable</strong>.</li>
+    <li>All payments must be made by <strong>credit card</strong>.</li>
+    <li>Any returned transaction (check or card) carries a <strong>$100.00</strong>.</li>
+    <li>This agreement <strong>does NOT include filing</strong> of the case with any funding source. Commercial filing support is contracted separately.</li></ul></details>
+  <details><summary>2 · Development timeline and deliverables</summary>
+    <ul><li>Estimated timeline: <strong>4 to 8 weeks</strong>, depending on the complexity of the plan and how quickly you deliver the requested documents.</li>
+    <li>If the case extends for reasons beyond OCS’s control, work will continue within available time and the company’s project queue.</li>
+    <li>Final deliverable: business plan in <strong>Word</strong> via email + financial projections in <strong>PDF</strong>, provided you have no outstanding balances.</li></ul></details>
+  <details><summary>3 · Scope and limitations of service</summary>
+    <ul><li>Includes up to a maximum of <strong>15 hours or 3 months</strong> (whichever comes first) of work and consulting. OCS keeps a log of time invested.</li>
+    <li>Additional hours or time are billed at <strong>$175.00 per hour</strong>, payable immediately.</li>
+    <li>If you decide not to continue, OCS will deliver the plan as completed to that point, provided there are no outstanding balances. Until any balance is settled, neither the plan nor the projections will be delivered.</li>
+    <li><strong>Not included:</strong> third-party payments — legal services, intermediaries, interest, appraisals, accounting, commissions, or other expenses. This agreement is solely and exclusively for the preparation of the business plan and financial projections.</li></ul></details>
+  <details><summary>4 · Your responsibilities as client</summary>
+    <ul><li>You must deliver the requested list of documents and information within <strong>no more than two weeks</strong> from signing.</li>
+    <li>If you don’t provide the information, OCS may pause the process until it’s received. <strong>60 days</strong> without information or contact = automatic termination of service.</li>
+    <li>You are responsible for providing <strong>all</strong> necessary information — especially financial information — current, accurate, and complete. OCS is released from liability for incomplete or inaccurate information you provide.</li>
+    <li>All communications and requests must be documented <strong>via email</strong>.</li>
+    <li>OCS may cancel the agreement if: you don’t respond for 60 days or more; you provide false or manipulated information; you fail to deliver documentation; you violate state, municipal, or federal laws; or you change the business model without written notice.</li></ul></details>
+  <details><summary>5 · Release of liability</summary>
+    <p>OCS, its affiliates, and employees <strong>do NOT guarantee</strong> loan or investment approval. OCS is limited to presenting the information you provide; <strong>it makes no decisions</strong> regarding approval or denial and <strong>does not grant loans</strong>. Its services are limited to processing the documentation required by the financial institution. We charge a flat fee, separate from any bank charges. You may process your loan directly with financial institutions if you prefer.</p></details>
+  <details><summary>6 · Refund policy</summary>
+    <p>If during the <strong>first 8 to 10 hours</strong> of developing the projections OCS determines your case has no chance of approval, we will notify you, calculate the hours invested at $175.00/hour, and refund the difference by check within <strong>15 business days</strong>. This clause applies <em>only</em> if OCS determines non-viability within that period. If you decide to withdraw or cancel, it does not apply.</p></details>
+  <details><summary>7 · Non-circumvention and non-exclusivity</summary>
+    <ul><li>You agree <strong>not to circumvent ("bypass")</strong> OCS in conversations, negotiations, or dealings with capital sources contacted through OCS’s efforts, neither directly nor through third parties. Breach carries damages plus court costs and attorney’s fees.</li>
+    <li><strong>No exclusivity:</strong> OCS works with multiple businesses, models, and industries.</li></ul></details>
+  <details><summary>8 · Confidentiality</summary>
+    <p>All information exchanged, provided, or created during the process will be kept in <strong>strict confidentiality</strong> and may only be disclosed to those who need it, with prior authorization. Violation of this term cancels the agreement immediately and exposes the violator to corresponding legal action.</p></details>
+  <details><summary>9 · Governing law and dispute resolution</summary>
+    <ul><li>This agreement is governed by the laws of the <strong>Commonwealth of Puerto Rico</strong>.</li>
+    <li>If any clause is declared void, the remainder of the agreement remains in full force and effect.</li>
+    <li>Disputes will first be addressed amicably; if unresolved, through an <strong>independent mediator</strong> (shared cost) and then an <strong>arbitrator</strong> (shared cost), pursuant to the Alternative Dispute Resolution Rules of the Supreme Court of Puerto Rico (2005).</li></ul></details>
+  <details><summary>10 · Term and acceptance</summary>
+    <ul><li>The validity and obligations of the agreement <strong>begin at the moment of signing</strong>.</li>
+    <li>This document constitutes the entire agreement between the parties. By signing, you declare you have read, interpreted, and understood it, and you accept it freely and voluntarily.</li></ul></details>
+</section>
+
+<section>
+  <h2>What you should know before filing your case</h2>
+  <p class="sub">A recap of what we covered in your orientation: what the bank will expect from you.</p>
+  <div class="saber">
+    <div class="scard"><h3>📋 Before filing</h3><ul>
+      <li>Business plan with 3-year financial projections and financial assumptions</li>
+      <li>Form the legal entity (Corporation, LLC, or DBA)</li>
+      <li>If it’s a franchise: sign the Franchise Agreement</li>
+      <li>Have the location identified (buy or lease) with an unsigned contract or letter of intent</li>
+      <li>Have at least <strong>20% in capital contribution</strong> of the total project cost</li>
+      <li>Have good credit</li>
+      <li>Be willing to provide collateral and personal guarantees</li></ul></div>
+    <div class="scard mid"><h3>🏦 During filing</h3><ul>
+      <li>You will submit: business plan, 3-year projections, financial assumptions, personal documents, business registration documents, quotes, lease agreement or letter of intent (or purchase agreement), franchise agreement if applicable, personal and business financial data</li>
+      <li>The process can take <strong>3 to 6 months</strong> depending on the bank and transaction type</li></ul></div>
+    <div class="scard last"><h3>✅ After approval</h3><ul>
+      <li>The bank will disburse <strong>directly to suppliers</strong>, based on the terms and conditions of the quotes</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Frequently asked questions</h2>
+  <p class="sub">What other clients asked before getting started:</p>
+  <details><summary>What do I receive when the business plan is complete?</summary><p>The business plan in Word format, the 3-year financial projections, the financial assumptions, and the use-of-funds table (if applicable).</p></details>
+  <details><summary>How long does the business plan take?</summary><p>Every plan is unique. The average is 4 to 8 weeks, depending on complexity and how quickly you deliver the data we need.</p></details>
+  <details><summary>How many pages is the business plan?</summary><p>Between 40 and 80 pages on average, depending on its intended use and the level of detail requested.</p></details>
+  <details><summary>What’s included in the business plan?</summary><p>Executive summary, operational and administrative structure, human resources, marketing plan, market and industry analysis, sales strategy, contingency plan, financial assumptions, and 3-year financial projections.</p></details>
+  <details><summary>What do I need to get started?</summary><p>The desire to start the process. We walk you through step by step everything you’ll need to do to obtain the capital you need.</p></details>
+  <details><summary>Are the business plan and commercial filing support handled separately?</summary><p>Correct. They are completely different processes and are handled separately. You’re not obligated to do the filing support with us: you can file your case with your preferred bank once we complete the plan and projections.</p></details>
+  <details><summary>Why hire OCS vs. other consultants?</summary><p>That’s the right question. To be straight with you: no one serious can guarantee approval of a commercial loan — not even us. What we do guarantee is the process: a case prepared for what the bank actually evaluates, and support when the bank has questions. 9 out of 10 cases we prepare are backed by local banks, because we don’t hand you a document and disappear: we stay with you until your case is ready.</p></details>
+  <details><summary>Does everything I invest count toward the loan?</summary><p>Yes. Every payment you make counts as part of the capital contribution you’ll need to present to the bank.</p></details>
+</section>
+
+<section>
+  <p class="commit">If everything you’ve seen here makes sense for your project, the next step is simple:</p>
+  <h2>Digital signature</h2>
+  <p class="sub">Your electronic signature is the equivalent of your handwritten signature and constitutes your acceptance of the agreement.</p>
+  <div class="sign">
+    <input type="text" id="signname" placeholder="Full name">
+    <canvas id="pad"></canvas>
+    <p style="font-size:14px;color:#5b6b7c;margin-top:12px"><input type="checkbox" id="accept"> I have read the terms and conditions, I accept the Service Agreement in its entirety, and I authorize my electronic signature.</p>
+  </div>
+</section>
+</div>
+
+<div class="totalbar">
+  <div><div style="font-size:14px;opacity:.8">Total today · <strong id="tln">Premium Plan</strong><span id="tgl"></span></div><div class="amt" id="tot">$5,500</div></div>
+  <button class="btn coral" style="border:none" onclick="pay()">Sign and pay with Stripe →</button>
+</div>
+<footer>Widubiz LLC, DBA Optimum Capital Services · 1-888-894-2088 · joe@optimumcapitalservices.com<br>Secure payment processed by Stripe on behalf of Widubiz LLC. OCS is a consulting firm, not a bank or lender.</footer>
+</div>
+
+<script>
+const LV={1:['Basic Plan',2800],2:['Intermediate Plan',3800],3:['Premium Plan',5500]};
+const TIER=3;
+const WHY='For sophisticated or higher-complexity projects that require deeper analysis and detailed financial projections.';
+let g=false;
+const fmt=n=>'$'+n.toLocaleString('en-US');
+function togG(){g=!g;document.getElementById('gchk').checked=g;document.getElementById('gestoria').classList.toggle('sel',g);upd();}
+function upd(){const p=LV[TIER][1];document.getElementById('tot').textContent=fmt(p);document.getElementById('tgl').textContent=g?' + Filing Support ($2,500 due at plan delivery)':'';}
+function pay(){var nm=document.getElementById('signname');if(!nm||!nm.value.trim()){alert('Please type your full name before signing.');return;}if(!signed){alert('Please draw your signature in the box before continuing.');return;}if(!document.getElementById('accept').checked){alert('Please accept the terms and conditions before continuing.');return;}window.location.href='https://buy.stripe.com/7sYfZgbd70a20PWasS5AQ03';}
+const c=document.getElementById('pad'),x=c.getContext('2d');let d=false,signed=false;
+function pos(e){const r=c.getBoundingClientRect();return[(e.clientX-r.left)*(c.width/r.width),(e.clientY-r.top)*(c.height/r.height)];}
+c.addEventListener('pointerdown',e=>{d=true;const[a,b]=pos(e);x.beginPath();x.moveTo(a,b);e.preventDefault();});
+c.addEventListener('pointermove',e=>{if(d){signed=true;const[a,b]=pos(e);x.lineTo(a,b);x.stroke();}});
+addEventListener('pointerup',()=>d=false);
+</script>
+<script>
+(function(){try{var m=new URLSearchParams(location.search).get('n');if(m){m=m.replace(/[^A-Za-z\u00C0-\u00FF' \-]/g,'').trim().slice(0,40);if(m){var el=document.getElementById('pname');if(el){el.textContent=m+', ';}}}}catch(e){}})();
+</script>
+<script>
+(function(){try{var a=document.getElementById('langtoggle');if(a&&location.search){a.href=a.getAttribute('href')+location.search;}}catch(e){}})();
+</script>
+</body>
+</html>

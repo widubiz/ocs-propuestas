@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Propuesta OCS · Plan Premium | Optimum Capital Services</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:#f2f5f9;color:#121e2b}
+  .bar .lang a{color:#fff;opacity:.85;text-decoration:underline;font-size:13px}
+  .bar{background:#1b3452;color:#fff;padding:10px 24px;font-size:13px;display:flex;justify-content:space-between}
+  .hide{display:none!important}
+  .qwrap{min-height:82vh;display:flex;align-items:center;justify-content:center;padding:30px 20px}
+  .qcard{background:#fff;border-radius:18px;padding:44px;max-width:620px;width:100%;margin-left:auto;margin-right:auto;box-shadow:0 10px 34px rgba(27,52,82,.1);text-align:center}
+  .qcard img{max-width:280px;margin-bottom:18px}
+  .qcard h1{font-size:28px;color:#1b3452;margin-bottom:10px}
+  .qcard h1 span{color:#cd5c3e}
+  .qcard .intro{color:#5b6b7c;margin-bottom:26px;line-height:1.65;font-size:16px}
+  .prog{display:flex;gap:6px;margin-bottom:26px}
+  .prog div{flex:1;height:6px;border-radius:4px;background:#dfe7f0}
+  .prog div.on{background:#ef8d6e}
+  .qq{font-size:20px;color:#1b3452;font-weight:700;margin-bottom:18px;text-align:left}
+  .opt{border:2px solid #d5dee9;border-radius:12px;padding:16px 18px;margin-bottom:10px;cursor:pointer;transition:.15s;text-align:left}
+  .opt:hover{border-color:#3d6995}
+  .opt h3{color:#1b3452;font-size:16px}
+  .opt p{font-size:13.5px;color:#5b6b7c;margin-top:4px}
+  .qnav{display:flex;justify-content:space-between;margin-top:20px}
+  .btn{background:#1b3452;color:#fff;border:none;border-radius:10px;padding:14px 32px;font-size:16px;font-weight:700;cursor:pointer}
+  .btn.coral{background:#cd5c3e}
+  .btn.ghost{background:none;color:#5b6b7c}
+  .btn.big{background:#ef8d6e;color:#1b3452;font-size:18px;padding:16px 52px}
+  .namein{width:100%;padding:14px;border:2px solid #d5dee9;border-radius:10px;font-size:17px;margin:6px 0 18px;text-align:center}
+  .loading{font-size:18px;color:#1b3452}
+  .spin{width:44px;height:44px;border:5px solid #dfe7f0;border-top-color:#cd5c3e;border-radius:50%;margin:0 auto 18px;animation:sp 1s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .brandbar{background:#fff;padding:16px 24px;box-shadow:0 2px 12px rgba(27,52,82,.08)}
+  .brandbar img{height:52px}
+  .brandbar .wrap{display:flex;align-items:center;justify-content:space-between}
+  .brandbar .tag{font-size:13px;color:#5b6b7c}
+  .wrap{max-width:940px;margin:0 auto;padding:0 20px}
+  .welcome{background:#fff;padding:52px 0 10px}
+  .welcome .card{background:#fff;border-left:6px solid #cd5c3e;padding:8px 0 8px 26px}
+  .welcome h1{font-size:30px;color:#1b3452;margin-bottom:14px}
+  .welcome h1 span{color:#cd5c3e}
+  .welcome p{color:#43536a;line-height:1.75;margin-bottom:12px;font-size:16px}
+  .welcome .firma{margin-top:18px;color:#1b3452;font-weight:700}
+  .welcome .firma small{display:block;font-weight:400;color:#5b6b7c}
+  section{padding:46px 0;border-bottom:1px solid #e0e7f0}
+  h2{font-size:24px;color:#1b3452;margin-bottom:6px}
+  .sub{color:#5b6b7c;margin-bottom:22px;line-height:1.6}
+  .first{background:linear-gradient(135deg,#1b3452,#3d6995);border-radius:14px;padding:34px;color:#fff}
+  .first h2{color:#fff}
+  .first h2 span{color:#ef8d6e}
+  .first p{opacity:.9;line-height:1.7;margin-bottom:14px}
+  .first ol{margin:6px 0 0 20px;opacity:.92;line-height:1.7}
+  .first ol li{margin-bottom:12px}
+  .first ol strong{color:#ef8d6e}
+  .prom{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .pcard{background:#fff;border-radius:12px;padding:24px;border-top:5px solid #cd5c3e;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .pcard h3{color:#1b3452;margin-bottom:8px;font-size:17px}
+  .pcard p{font-size:13.5px;color:#5b6b7c;line-height:1.6;font-style:italic}
+  .valor{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}
+  .vstat{background:#fff;border-radius:12px;padding:22px 12px;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .vstat .n{font-size:34px;font-weight:800;color:#cd5c3e}
+  .vstat .d{font-size:12.5px;color:#5b6b7c;margin-top:6px;line-height:1.5}
+  .flow{position:relative;margin-top:8px;padding-left:8px}
+  .flow:before{content:"";position:absolute;left:31px;top:10px;bottom:10px;width:4px;background:linear-gradient(#3d6995,#cd5c3e);border-radius:4px}
+  .fstep{position:relative;display:flex;gap:18px;margin-bottom:18px}
+  .fdot{flex:0 0 56px;width:56px;height:56px;border-radius:50%;background:#1b3452;color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center;z-index:1;box-shadow:0 4px 12px rgba(27,52,82,.25)}
+  .fstep:last-child .fdot{background:#cd5c3e}
+  .fcard{background:#fff;border-radius:12px;padding:20px 22px;flex:1;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .fcard h3{color:#1b3452;font-size:17px;margin-bottom:8px}
+  .fcard p{font-size:14px;color:#5b6b7c;line-height:1.6}
+  .fcard ul{font-size:13.5px;color:#5b6b7c;margin:8px 0 0 18px;line-height:1.65}
+  .who{font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;vertical-align:middle;margin-left:8px}
+  .who.j{background:#e6f0fa;color:#1b3452}
+  .who.t{background:#ffede5;color:#cd5c3e}
+  .fmeta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-size:13px;color:#1b3452;background:#f2f5f9;border-radius:8px;padding:10px 14px}
+  .flowfoot{text-align:center;font-size:13.5px;color:#5b6b7c;margin-top:6px}
+  .res{background:#fff;border-radius:14px;padding:30px;box-shadow:0 4px 16px rgba(27,52,82,.07)}
+  .res .claim{font-size:17px;color:#1b3452;line-height:1.6;margin-top:6px}
+  .res .claim strong{color:#cd5c3e}
+  .marq{overflow:hidden;margin-top:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .mtrack{display:inline-flex;gap:16px;padding:6px 8px;animation:mscroll 36s linear infinite;white-space:nowrap}
+  .mtrack.rev{animation-direction:reverse;animation-duration:44s}
+  .marq:hover .mtrack{animation-play-state:paused}
+  @keyframes mscroll{to{transform:translateX(-50%)}}
+  .lcard{background:#fff;border:1px solid #e6ecf4;border-radius:12px;height:92px;min-width:150px;display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;box-shadow:0 3px 10px rgba(27,52,82,.08)}
+  .lcard img{max-height:64px;max-width:170px;width:auto;height:auto;object-fit:contain}
+  .inversion{background:linear-gradient(135deg,#1b3452,#3d6995);color:#fff;border-radius:14px;padding:34px}
+  .inversion h2{color:#fff}.inversion .lvl{font-size:34px;font-weight:800;color:#ef8d6e;margin:6px 0}
+  .inversion .price{font-size:46px;font-weight:800;color:#fff}
+  .inversion p{opacity:.88;line-height:1.65;margin-top:10px;max-width:640px}
+  .inversion .note{font-size:13px;opacity:.7;margin-top:12px}
+  .gpn{background:#e6f0fa;border-radius:14px;padding:30px}
+  .gpn h2{color:#1b3452}.gpn h2 span{color:#cd5c3e}
+  .gpn p{color:#43536a;line-height:1.65;margin-bottom:10px}
+  .pill{display:inline-block;background:#cd5c3e;color:#fff;font-weight:700;font-size:12.5px;padding:6px 14px;border-radius:20px;margin-bottom:12px}
+  .addon{background:#fff;border:2px dashed #3d6995;border-radius:12px;padding:22px;display:flex;gap:14px;cursor:pointer}
+  .addon.sel{border-style:solid;border-color:#cd5c3e;background:#fffdf8}
+  .addon input{margin-top:4px;transform:scale(1.3)}
+  .addon h3{color:#1b3452;font-size:17px}
+  .addon p{font-size:14px;color:#5b6b7c;line-height:1.6;margin-top:6px}
+  .gterms{background:#fdf6ef;border:1px solid #e8c9a8;border-radius:12px;padding:18px 20px;margin-top:14px;font-size:14px;color:#1b3452}
+  .gterms h4{margin:0 0 10px;font-size:15px;color:#1b3452}
+  .gterms ul{margin:0;padding-left:20px}
+  .gterms li{margin:7px 0}
+  .optline{margin-top:10px}
+  .math{background:#e6f0fa;border-radius:8px;padding:12px 16px;font-size:14px;margin-top:10px;color:#1b3452}
+  details{background:#fff;border:1px solid #d5dee9;border-radius:10px;margin-bottom:10px;padding:15px 18px}
+  summary{font-weight:600;color:#1b3452;cursor:pointer;font-size:15px}
+  details p,details ul{font-size:14px;color:#5b6b7c;margin-top:8px;line-height:1.65}
+  details ul{margin-left:18px}
+  details li{margin-bottom:6px}
+  .saber{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .saber .scard{background:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 16px rgba(27,52,82,.07);border-top:5px solid #3d6995}
+  .saber .scard.mid{border-top-color:#ef8d6e}
+  .saber .scard.last{border-top-color:#cd5c3e}
+  .saber h3{color:#1b3452;font-size:16px;margin-bottom:10px}
+  .saber ul{font-size:13.5px;color:#5b6b7c;margin-left:16px;line-height:1.65}
+  .saber li{margin-bottom:7px}
+  .sign{background:#fff;border:1px solid #d5dee9;border-radius:12px;padding:24px}
+  .sign input[type=text]{width:100%;padding:12px;border:1px solid #c2cfdd;border-radius:8px;font-size:15px;margin:8px 0 14px}
+  canvas{width:100%;height:150px;border:2px dashed #9fb2c8;border-radius:8px;background:#fafbfc;cursor:crosshair;touch-action:none}
+  .totalbar{position:sticky;bottom:0;background:#1b3452;color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .totalbar .amt{font-size:30px;font-weight:800;color:#ef8d6e}
+  footer{text-align:center;padding:26px;font-size:12.5px;color:#8a99ad;line-height:1.7}
+  @media(max-width:760px){.prom{grid-template-columns:1fr}.valor{grid-template-columns:1fr 1fr}.saber{grid-template-columns:1fr}}
+.preframe{color:#ffe1b8;font-size:16px;line-height:1.65;margin:0 0 20px}
+.risk{color:#cfe0ef;font-size:14px;line-height:1.6;margin:16px 0 0;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.commit{font-size:17px;font-weight:600;color:#1b3452;margin:0 0 8px}
+</style>
+</head>
+<body>
+<div class="bar"><span>Propuesta OCS · Plan Premium</span><span class="lang"><a id="langtoggle" href="propuesta-ocs-plan-premium-en.html">English</a></span></div>
+
+<!-- ============ PROPUESTA ============ -->
+<div id="prop">
+<div class="brandbar"><div class="wrap">
+  <img src="img/fcf2778ad8.png" alt="Optimum Capital Services">
+  <span class="tag">Propuesta personalizada · 1-888-894-2088</span>
+</div></div>
+
+<div class="welcome"><div class="wrap"><div class="card">
+  <h1><span id="pname"></span>Gracias por la oportunidad de trabajar en tu proyecto</h1>
+  <p>Basado en lo que me contaste en la orientación, preparé esta propuesta personalmente para ti.</p>
+  <p>Llevo más de 20 años trabajando con cientos de empresarios, ayudándolos a desarrollar sus negocios. Sé lo que significa construir un negocio exitoso y darle una buena calidad de vida a tu familia — pero también sé lo que cuesta enfrentar los retos sin la guía correcta: decisiones que se pagan con dinero y tiempo perdido por no saber qué hacer ni cómo hacerlo.</p>
+  <p>Optimum Capital Services no solo prepara tu plan de negocio y tus proyecciones financieras. Nuestro proceso está diseñado para llevarte paso a paso: que entiendas lo que realmente significa montar un negocio, que conozcas financieramente en qué te estás metiendo y que cuentes con el apoyo de alguien que vela por tus intereses, para que tomes las mejores decisiones posibles.</p>
+  <p>Esta propuesta va mucho más allá de un documento: es el compromiso mío y de mi equipo de trabajar para que ese proyecto que tienes en mente se convierta en realidad.</p>
+  <div class="firma">Joe Maldonado<small>Presidente · Widubiz LLC, DBA Optimum Capital Services</small></div>
+</div></div></div>
+
+<div class="wrap">
+
+<section>
+  <div class="first">
+    <h2>Importante: antes de invertir un dólar en renta, equipos, crear corporaciones o <span>franchise fees</span>, empieza aquí</h2>
+    <p>La mayoría de la gente empieza su proyecto al revés: firma un local o paga un franchise fee antes de saber si los números dan. Es la forma más cara de aprender. Por eso nosotros somos tu <strong>primer paso</strong>:</p>
+    <ol>
+      <li><strong>Determinamos la viabilidad.</strong> Basados en tu perfil, hacemos un análisis y determinamos si el negocio y la transacción que quieres realizar son viables, antes de que comprometas tu dinero.</li>
+      <li><strong>Construimos primero tus proyecciones financieras.</strong> Modelo económico, canales de ingresos y presupuestos: renta, utilidades, nómina. Con esta información sabrás en qué te estás metiendo, cuánto te va a costar la transacción y tendrás estructura y visibilidad <em>antes</em> de buscar locales o gastar en registros de corporación.</li>
+      <li><strong>Te decimos qué hacer, cómo hacerlo y cuándo hacerlo</strong> — y te damos el apoyo para que lo hagas correctamente.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>Nuestra promesa</h2>
+  <p class="sub">Tres compromisos que firmamos contigo desde el día uno:</p>
+  <div class="prom">
+    <div class="pcard"><h3>🗣️ Te hablamos claro</h3><p>"No le pondremos frosting al bizcocho. Te decimos las cosas como son. No queremos hacerte perder tiempo ni dinero."</p></div>
+    <div class="pcard"><h3>🔍 Buscamos alternativas</h3><p>"Sabemos que nadie tiene un caso perfecto. Buscamos todas las opciones que se adaptan a tu perfil y necesidades."</p></div>
+    <div class="pcard"><h3>🛡️ Protegemos tus intereses</h3><p>"Nos convertimos en tus mentores y consultores con un solo objetivo: apoyarte a tomar las decisiones correctas."</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Nuestra oferta de valor</h2>
+  <p class="sub">Por qué los bancos toman en serio un caso preparado por OCS:</p>
+  <div class="valor">
+    <div class="vstat"><div class="n">+20</div><div class="d">Años de experiencia en transacciones comerciales</div></div>
+    <div class="vstat"><div class="n">90%</div><div class="d">De los casos trabajados son aprobados</div></div>
+    <div class="vstat"><div class="n">20+</div><div class="d">Franquicias trabajadas en PR y Estados Unidos</div></div>
+    <div class="vstat"><div class="n">PR+EU</div><div class="d">Relación con bancos, cooperativas e inversionistas privados</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Cómo trabajamos: tu plan paso a paso</h2>
+  <p class="sub">Esto es exactamente lo que pasa desde que firmas hasta que tu caso está listo para el banco. Sin misterios.</p>
+  <div class="flow">
+    <div class="fstep">
+      <div class="fdot">1</div>
+      <div class="fcard"><h3>🤝 Onboarding y entrevista inicial <span class="who t">Juntos</span></h3>
+      <p>Dos reuniones por Zoom: <strong>onboarding</strong> (45 min – 1 h: herramientas, documentos, accesos) y <strong>entrevista inicial</strong> (1 – 2 h: conocer tu proyecto y tus expectativas).</p>
+      <ul><li>Cuestionario empresarial</li><li>Acceso a Google Drive, grupo privado de WhatsApp, Customer Portal y grabaciones de reuniones</li></ul>
+      <div class="fmeta"><span>📦 <strong>Recibes:</strong> todos tus accesos + plan de trabajo</span><span>⏱️ Semana 1</span></div></div>
+    </div>
+    <div class="fstep">
+      <div class="fdot">2</div>
+      <div class="fcard"><h3>📊 Proyecciones financieras <span class="who j">Joe</span></h3>
+      <p>Proyecciones financieras a 3 años con supuestos financieros (en inglés). Hasta 3 revisiones, con reporte semanal de progreso por email y WhatsApp.</p>
+      <div class="fmeta"><span>📦 <strong>Recibes:</strong> proyecciones (PDF) + supuestos (Word)</span><span>⏱️ 15–30 días</span></div></div>
+    </div>
+    <div class="fstep">
+      <div class="fdot">3</div>
+      <div class="fcard"><h3>✍️ Desarrollo del plan de negocios <span class="who j">Joe</span></h3>
+      <p>Redacción de 60–80 páginas: resumen ejecutivo, estructura operacional y administrativa, productos y servicios, análisis de mercado, mercadeo y ventas, reclutamiento, plan de contingencia. Hasta 2 revisiones, con reporte semanal.</p>
+      <div class="fmeta"><span>📦 <strong>Recibes:</strong> borrador para tu revisión</span><span>⏱️ 30 días</span></div></div>
+    </div>
+    <div class="fstep">
+      <div class="fdot">4</div>
+      <div class="fcard"><h3>✅ Entrega final <span class="who t">Juntos</span></h3>
+      <p>Revisamos el plan contigo y te lo entregamos en formato digital 100% editable, siempre que no tengas balances pendientes.</p>
+      <div class="fmeta"><span>📦 <strong>Recibes:</strong> plan (Word) + proyecciones (PDF) por email</span><span>⏱️ 4–8 semanas en total</span></div></div>
+    </div>
+  </div>
+  <p class="flowfoot">🔵 Lo trabaja Joe &nbsp;·&nbsp; 🟠 Lo haces tú &nbsp;·&nbsp; 🟢 Lo hacemos juntos &nbsp;—&nbsp; siempre sabrás en qué paso está tu proyecto.</p>
+</section>
+
+<section>
+  <h2>Nuestros resultados</h2>
+  <p class="sub">Más de 20 años preparando casos que la banca toma en serio.</p>
+  <div class="res">
+    <div class="claim">El <strong>90% de nuestros casos son respaldados por la banca local.</strong> Estas son algunas de las marcas y empresas que hemos apoyado:</div>
+    <div class="marq"><div class="mtrack"><span class="lcard"><img src="img/6d8b42dd77.jpeg" alt="nissan"></span><span class="lcard"><img src="img/f8a1340868.jpeg" alt="kia"></span><span class="lcard"><img src="img/6477dde0e1.jpeg" alt="marcos-pizza"></span><span class="lcard"><img src="img/73cdbae379.jpeg" alt="taco-maker"></span><span class="lcard"><img src="img/e6b30bcc0e.jpeg" alt="juan-valdez"></span><span class="lcard"><img src="img/3e47c777b7.jpeg" alt="wahlburgers"></span><span class="lcard"><img src="img/0e3ba69ffc.jpeg" alt="mercy-corps"></span><span class="lcard"><img src="img/7ed09bd337.jpeg" alt="foundation-pr"></span><span class="lcard"><img src="img/1622294d88.jpeg" alt="tasty-lemon"></span><span class="lcard"><img src="img/6d8b42dd77.jpeg" alt="nissan"></span><span class="lcard"><img src="img/f8a1340868.jpeg" alt="kia"></span><span class="lcard"><img src="img/6477dde0e1.jpeg" alt="marcos-pizza"></span><span class="lcard"><img src="img/73cdbae379.jpeg" alt="taco-maker"></span><span class="lcard"><img src="img/e6b30bcc0e.jpeg" alt="juan-valdez"></span><span class="lcard"><img src="img/3e47c777b7.jpeg" alt="wahlburgers"></span><span class="lcard"><img src="img/0e3ba69ffc.jpeg" alt="mercy-corps"></span><span class="lcard"><img src="img/7ed09bd337.jpeg" alt="foundation-pr"></span><span class="lcard"><img src="img/1622294d88.jpeg" alt="tasty-lemon"></span></div></div>
+    <div class="marq"><div class="mtrack rev"><span class="lcard"><img src="img/a8efc431fc.jpeg" alt="wings-fries"></span><span class="lcard"><img src="img/5e3368b20d.jpeg" alt="sabor-frappe"></span><span class="lcard"><img src="img/445aff02b0.jpeg" alt="tostao"></span><span class="lcard"><img src="img/98cfe02428.jpeg" alt="acai-express"></span><span class="lcard"><img src="img/22c72d8992.jpeg" alt="motor-ambar"></span><span class="lcard"><img src="img/ca91a9d0e2.jpeg" alt="paletados"></span><span class="lcard"><img src="img/7b9ea318f1.jpeg" alt="la-pachanga"></span><span class="lcard"><img src="img/a13204d1eb.jpeg" alt="antoninos"></span><span class="lcard"><img src="img/a8efc431fc.jpeg" alt="wings-fries"></span><span class="lcard"><img src="img/5e3368b20d.jpeg" alt="sabor-frappe"></span><span class="lcard"><img src="img/445aff02b0.jpeg" alt="tostao"></span><span class="lcard"><img src="img/98cfe02428.jpeg" alt="acai-express"></span><span class="lcard"><img src="img/22c72d8992.jpeg" alt="motor-ambar"></span><span class="lcard"><img src="img/ca91a9d0e2.jpeg" alt="paletados"></span><span class="lcard"><img src="img/7b9ea318f1.jpeg" alt="la-pachanga"></span><span class="lcard"><img src="img/a13204d1eb.jpeg" alt="antoninos"></span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="inversion">
+    <h2 style="color:#fff">Tu inversión</h2>
+    <p class="preframe">Antes del número, una pregunta honesta: ¿cuánto cuesta un caso mal presentado? De 3 a 6 meses esperando la respuesta del banco, para después empezar de cero. Esta inversión es lo que evita eso.</p>
+    <div class="lvl" id="lnivel">Plan Premium</div>
+    <div class="price" id="lprecio">$5,500</div>
+    <p id="lwhy">Para proyectos sofisticados o de mayor complejidad, que requieren un análisis más profundo y proyecciones financieras detalladas.</p>
+    <p class="note">Pago único con tarjeta de crédito al firmar. No reembolsable.</p>
+    <p class="risk">Y tienes una protección poco común: si en las primeras 8 a 10 horas del proyecto determinamos que tu caso no es viable, te devolvemos la diferencia, según los términos del contrato.</p>
+  </div>
+</section>
+
+<section>
+  <div class="gpn">
+    <span class="pill">INCLUIDO EN TU PROPUESTA</span>
+    <img src="img/optimum-360-logo.png" alt="Optimum 360" style="height:64px;width:auto;max-width:100%;display:block;margin-bottom:14px">
+    <h2>Optimum <span>360</span></h2>
+    <p><strong>¿Qué es?</strong> Optimum 360 es tu portal privado de cliente: el espacio de trabajo donde vive tu caso. Ahí sigues el progreso de tu proyecto, subes y recibes tus documentos de forma segura, ves tus tareas y próximos pasos, te comunicas directamente con nuestro equipo y recibes tu plan de negocios y tus proyecciones.</p>
+    <p><strong>Al firmar tu contrato, recibes tu acceso a Optimum 360.</strong></p>
+    <img src="img/guia-para-negocios-logo.png" alt="Guía para Negocios" style="height:64px;width:auto;max-width:100%;display:block;margin:26px 0 6px">
+    <h2 style="margin-top:8px">Guía para <span>Negocios</span></h2>
+    <p><strong>¿Qué es?</strong> Guía para Negocios es la membresía educativa y de acompañamiento de Optimum: formación práctica, plantillas, tutoriales y comunidad para que tomes decisiones con criterio mientras desarrollas tu negocio.</p>
+    <p><strong>Y lo tienes GRATIS desde ya:</strong> no tienes que esperar a firmar — tu acceso a Guía para Negocios es sin costo desde hoy, para que vayas aprendiendo mientras preparamos tu caso.</p>
+    <p><strong>¿Cuál es la diferencia?</strong> Guía para Negocios es tu escuela: educación, plantillas y comunidad para decidir con criterio. Optimum 360 es tu oficina de trabajo: el portal privado donde nuestro equipo trabaja tu caso contigo, documento a documento, hasta radicarlo.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Opcional: Gestoría Comercial</h2>
+  <p class="sub">¿Quieres que vayamos al banco por ti? Radicamos tu caso y te acompañamos hasta el cierre. <em>Requiere un contrato por separado.</em></p>
+  <div class="addon" id="gestoria" onclick="togG()">
+    <input type="checkbox" id="gchk" onclick="event.stopPropagation();togG()">
+    <div><h3>Sí, quiero que OCS maneje mi Gestoría Comercial</h3>
+    <p>Análisis del caso, preparación del paquete, radicación a fuentes de capital y seguimiento hasta la determinación.</p>
+    <p class="optline"><strong>100% opcional.</strong> No tienes que contratarla: puedes radicar tu caso por tu cuenta o con tu banco de preferencia.</p>
+    <p class="optline"><strong>$2,500 de retainer — no se paga hoy.</strong> Se paga cuando te entreguemos tu plan de negocios final.</p>
+    <div class="math"><strong>El retainer se resta del success fee.</strong> Ej.: success fee de $5,000 − $2,500 = <strong>$2,500 de balance</strong> al aprobarse.</div></div>
+  </div>
+<div class="gterms">
+    <h4>Términos de la Gestoría Comercial — léelos antes de marcar la casilla</h4>
+    <ul>
+      <li><strong>Es 100% opcional.</strong> Marcar la casilla <strong>no</strong> te obliga a contratarla hoy: solo nos indica que quieres que manejemos la radicación de tu caso.</li>
+      <li><strong>Retainer de $2,500 — no se paga hoy.</strong> Se paga cuando te entreguemos tu plan de negocios final.</li>
+      <li>El retainer <strong>se acredita contra el success fee</strong>. Ejemplo: success fee de $5,000 − $2,500 = $2,500 de balance al aprobarse.</li>
+      <li><strong>Success fee sobre el monto aprobado:</strong> 3% ($100,000–$500,000) · 2% ($500,000–$1,000,000) · 1% (más de $1,000,000). Pagadero al cierre/desembolso.</li>
+      <li>Requiere un <strong>contrato de Gestoría Comercial por separado</strong>, que firmarás antes de que radiquemos tu caso.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Términos y condiciones del servicio</h2>
+  <p class="sub">Estos son los términos del <strong>Contrato de Servicio de Plan de Negocios, Proyecciones Financieras y Consultoría</strong> de Widubiz LLC, DBA Optimum Capital Services, presentados aquí para tu revisión antes de firmar. Al firmar y pagar, aceptas este contrato en su totalidad.</p>
+  <details><summary>1 · Honorarios y formas de pago</summary>
+    <ul><li>Tarifa única pagadera al momento de firmar el contrato. Este pago <strong>no es reembolsable</strong>.</li>
+    <li>Todo pago debe realizarse con <strong>tarjeta de crédito</strong>.</li>
+    <li>Toda transacción devuelta (cheque o tarjeta) conlleva un cargo de <strong>$100.00</strong>.</li>
+    <li>Este contrato <strong>NO incluye la radicación</strong> del caso a ninguna fuente de financiamiento. La gestoría comercial se contrata por separado.</li></ul></details>
+  <details><summary>2 · Tiempo de desarrollo y entregables</summary>
+    <ul><li>Tiempo estimado: <strong>4 a 8 semanas</strong>, sujeto a la complejidad del plan y a cuán rápido entregues los documentos solicitados.</li>
+    <li>Si el caso se extiende por razones fuera del control de OCS, se trabajará dentro del tiempo disponible y el orden de proyectos de la empresa.</li>
+    <li>Entregable final: plan de negocios en <strong>Word</strong> vía email + proyecciones financieras en <strong>PDF</strong>, siempre que no tengas balances pendientes.</li></ul></details>
+  <details><summary>3 · Alcance y limitación del servicio</summary>
+    <ul><li>Incluye hasta un máximo de <strong>15 horas o 3 meses</strong> (lo primero que ocurra) de trabajo y consultoría. OCS mantiene bitácora del tiempo invertido.</li>
+    <li>Horas o tiempo adicional se facturan a <strong>$175.00 por hora</strong>, pagaderos al momento.</li>
+    <li>Si decides no continuar, OCS te entrega el plan hasta donde esté completado, siempre que no haya balances pendientes. Hasta saldar cualquier balance, no se entrega el plan ni las proyecciones.</li>
+    <li><strong>No incluidos:</strong> pagos a terceros — servicios legales, intermediarios, intereses, tasaciones, contables, comisiones u otros gastos. Este contrato es único y exclusivo para la preparación del plan de negocios y las proyecciones financieras.</li></ul></details>
+  <details><summary>4 · Tus responsabilidades como cliente</summary>
+    <ul><li>Deberás entregar el listado de documentos e información en un periodo <strong>no mayor de dos semanas</strong> desde la firma.</li>
+    <li>Si no presentas la información, OCS puede detener el proceso hasta recibirla. <strong>60 días</strong> sin información ni contacto = terminación automática del servicio.</li>
+    <li>Eres responsable de proveer <strong>toda</strong> la información necesaria — en especial la financiera — actualizada, correcta y completa. OCS queda relevado de responsabilidad por información incompleta o errónea que suministres.</li>
+    <li>Toda comunicación y petición deberá documentarse <strong>vía correo electrónico</strong>.</li>
+    <li>OCS puede cancelar el contrato si: no respondes por 60 días o más; provees información falsa o manipulada; no entregas la documentación; violas leyes estatales, municipales o federales; o cambias el modelo de negocio sin notificarlo por escrito.</li></ul></details>
+  <details><summary>5 · Relevo de responsabilidad</summary>
+    <p>OCS, sus afiliadas y empleados <strong>NO garantizan</strong> la aprobación del préstamo o inversión. OCS se limita a presentar la información que tú proveas; <strong>no toma decisiones</strong> sobre aprobación o denegación y <strong>no concede préstamos</strong>. Sus servicios se limitan a tramitar la documentación requerida por la institución financiera. Cobramos una tarifa fija, separada de cualquier cargo del banco. Tú puedes tramitar tu préstamo directamente con las instituciones financieras si lo prefieres.</p></details>
+  <details><summary>6 · Política de devolución</summary>
+    <p>Si durante las <strong>primeras 8 a 10 horas</strong> del desarrollo de las proyecciones OCS determina que tu caso no tiene posibilidades de aprobación, te lo comunicaremos, calcularemos las horas invertidas a $175.00/hora y te devolveremos la diferencia por cheque dentro de los próximos <strong>15 días laborables</strong>. Esta cláusula aplica <em>únicamente</em> si OCS determina la no viabilidad en ese periodo. Si tú decides desistir o cancelar, no aplica.</p></details>
+  <details><summary>7 · Evasión y no exclusividad</summary>
+    <ul><li>Te comprometes a <strong>no evadir ("bypass")</strong> a OCS en conversaciones, negociaciones o trámites con las fuentes de capital contactadas mediante los esfuerzos de OCS, ni directamente ni a través de terceros. El incumplimiento conlleva daños y perjuicios más costas y honorarios de abogados.</li>
+    <li><strong>No hay exclusividad:</strong> OCS trabaja con múltiples negocios, modelos e industrias.</li></ul></details>
+  <details><summary>8 · Confidencialidad</summary>
+    <p>Toda información intercambiada, facilitada o creada durante el proceso se mantendrá en <strong>estricta confidencialidad</strong> y solo podrá revelarse a quienes la necesiten con autorización previa. La violación de este término cancela el contrato inmediatamente y expone a las acciones legales correspondientes.</p></details>
+  <details><summary>9 · Ley aplicable y resolución de conflictos</summary>
+    <ul><li>Este contrato se rige por las leyes del <strong>Estado Libre Asociado de Puerto Rico</strong>.</li>
+    <li>Si alguna cláusula fuese declarada nula, el resto del contrato mantiene toda su fuerza y vigor.</li>
+    <li>Los conflictos se intentarán resolver amistosamente; de no lograrse, mediante <strong>mediador independiente</strong> (costo compartido) y luego <strong>árbitro</strong> (costo compartido), conforme al Reglamento de Métodos Alternos de Solución de Conflictos del Tribunal Supremo de Puerto Rico (2005).</li></ul></details>
+  <details><summary>10 · Vigencia y aceptación</summary>
+    <ul><li>La validez y las obligaciones del contrato <strong>comienzan al momento de la firma</strong>.</li>
+    <li>Este documento constituye el acuerdo completo entre las partes. Al firmar, declaras haberlo leído, interpretado y entendido, y lo aceptas libre y voluntariamente.</li></ul></details>
+</section>
+
+<section>
+  <h2>Cosas que debes saber antes de radicar tu caso</h2>
+  <p class="sub">Un resumen de lo que hablamos en la mentoría: lo que el banco va a esperar de ti.</p>
+  <div class="saber">
+    <div class="scard"><h3>📋 Antes de radicar</h3><ul>
+      <li>Plan de negocios con proyecciones financieras a 3 años y supuestos financieros</li>
+      <li>Crear la entidad legal (Corporación, LLC o DBA)</li>
+      <li>Si es franquicia: firmar el Contrato de Franquicia</li>
+      <li>Tener identificado el local (comprar o rentar) con contrato sin firmar o carta de intención</li>
+      <li>Tener al menos un <strong>20% de aportación de capital</strong> del costo total del proyecto</li>
+      <li>Tener buen crédito</li>
+      <li>Estar dispuesto a dar colaterales y garantías personales</li></ul></div>
+    <div class="scard mid"><h3>🏦 Durante la radicación</h3><ul>
+      <li>Presentarás: plan de negocios, proyecciones a 3 años, supuestos financieros, documentos personales, documentos del registro del negocio, cotizaciones, contrato de arrendamiento o carta de intención (o contrato de compra-venta), contrato de franquicia si aplica, data financiera personal y del negocio</li>
+      <li>El proceso puede tomar de <strong>3 a 6 meses</strong> según el banco y el tipo de transacción</li></ul></div>
+    <div class="scard last"><h3>✅ Después de la aprobación</h3><ul>
+      <li>El banco desembolsará <strong>directamente a los suplidores</strong>, basado en los términos y condiciones de las cotizaciones</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Preguntas frecuentes</h2>
+  <p class="sub">Lo que otros clientes preguntaron antes de empezar:</p>
+  <details><summary>¿Qué me entregan al completar el plan de negocios?</summary><p>El plan de negocios en formato Word, las proyecciones financieras a 3 años, los supuestos financieros y la tabla de uso de fondos (si aplica).</p></details>
+  <details><summary>¿Cuánto tiempo tarda el plan de negocios?</summary><p>Cada plan es único. El promedio es de 4 a 8 semanas, dependiendo de la complejidad y de cuán rápido nos entregues la data necesaria.</p></details>
+  <details><summary>¿Cuántas páginas tiene el plan de negocios?</summary><p>Entre 40 y 80 páginas en promedio, según para qué se utilizará y el nivel de detalle solicitado.</p></details>
+  <details><summary>¿Qué incluye el plan de negocios?</summary><p>Resumen ejecutivo, estructura operacional, administrativa, recursos humanos, plan de mercadeo, análisis del mercado e industria, estrategia de ventas, plan de contingencia, supuestos financieros y proyecciones financieras a 3 años.</p></details>
+  <details><summary>¿Qué necesito para comenzar?</summary><p>Los deseos de comenzar el proceso. Te llevamos de la mano paso a paso en todo lo que necesitarás hacer para obtener el capital que necesitas.</p></details>
+  <details><summary>¿El plan de negocios y la gestoría comercial se trabajan por separado?</summary><p>Correcto. Son procesos totalmente diferentes y se trabajan por separado. No estás obligado(a) a trabajar la gestoría con nosotros: puedes radicar tu caso en tu banco de preferencia una vez completemos el plan y las proyecciones.</p></details>
+  <details><summary>¿Por qué contratar a OCS vs otros consultores?</summary><p>Es la pregunta correcta. Para hablarte claro: nadie serio te puede garantizar la aprobación de un préstamo comercial, ni nosotros. Lo que sí te garantizamos es el proceso: un caso preparado para lo que el banco realmente evalúa, y acompañamiento cuando el banco haga preguntas. 9 de cada 10 casos que preparamos son respaldados por la banca local, porque no te entregamos un documento y desaparecemos: nos quedamos contigo hasta que tu caso esté listo.</p></details>
+  <details><summary>¿Todo lo que invierto me cuenta para el préstamo?</summary><p>Sí. Todos los pagos que haces cuentan como parte de la aportación de capital que deberás presentar en el banco.</p></details>
+</section>
+
+<section>
+  <p class="commit">Si todo lo que viste aquí tiene sentido para tu proyecto, el siguiente paso es simple:</p>
+  <h2>Firma digital</h2>
+  <p class="sub">Tu firma electrónica equivale a tu firma manuscrita y constituye tu aceptación del contrato.</p>
+  <div class="sign">
+    <input type="text" id="signname" placeholder="Nombre completo">
+    <canvas id="pad"></canvas>
+    <p style="font-size:14px;color:#5b6b7c;margin-top:12px"><input type="checkbox" id="accept"> He leído los términos y condiciones, acepto el Contrato de Servicio en su totalidad y autorizo mi firma electrónica.</p>
+  </div>
+</section>
+</div>
+
+<div class="totalbar">
+  <div><div style="font-size:14px;opacity:.8">Total hoy · <strong id="tln">Plan Premium</strong><span id="tgl"></span></div><div class="amt" id="tot">$5,500</div></div>
+  <button class="btn coral" style="border:none" onclick="pay()">Firmar y pagar con Stripe →</button>
+</div>
+<footer>Widubiz LLC, DBA Optimum Capital Services · 1-888-894-2088 · joe@optimumcapitalservices.com<br>Pago seguro procesado por Stripe a nombre de Widubiz LLC. OCS es firma de consultoría, no banco ni prestamista.</footer>
+</div>
+
+<script>
+const LV={1:['Plan Básico',2800],2:['Plan Intermedio',3800],3:['Plan Premium',5500]};
+const TIER=3;
+const WHY='Para proyectos sofisticados o de mayor complejidad, que requieren un análisis más profundo y proyecciones financieras detalladas.';
+let g=false;
+const fmt=n=>'$'+n.toLocaleString('en-US');
+function togG(){g=!g;document.getElementById('gchk').checked=g;document.getElementById('gestoria').classList.toggle('sel',g);upd();}
+function upd(){const p=LV[TIER][1];document.getElementById('tot').textContent=fmt(p);document.getElementById('tgl').textContent=g?' + Gestoría ($2,500 al entregar el plan)':'';}
+function pay(){var nm=document.getElementById('signname');if(!nm||!nm.value.trim()){alert('Por favor escribe tu nombre completo antes de firmar.');return;}if(!signed){alert('Por favor dibuja tu firma en el recuadro antes de continuar.');return;}if(!document.getElementById('accept').checked){alert('Por favor acepta los términos y condiciones antes de continuar.');return;}window.location.href='https://buy.stripe.com/7sYfZgbd70a20PWasS5AQ03';}
+const c=document.getElementById('pad'),x=c.getContext('2d');let d=false,signed=false;
+function pos(e){const r=c.getBoundingClientRect();return[(e.clientX-r.left)*(c.width/r.width),(e.clientY-r.top)*(c.height/r.height)];}
+c.addEventListener('pointerdown',e=>{d=true;const[a,b]=pos(e);x.beginPath();x.moveTo(a,b);e.preventDefault();});
+c.addEventListener('pointermove',e=>{if(d){signed=true;const[a,b]=pos(e);x.lineTo(a,b);x.stroke();}});
+addEventListener('pointerup',()=>d=false);
+</script>
+<script>
+(function(){try{var m=new URLSearchParams(location.search).get('n');if(m){m=m.replace(/[^A-Za-z\u00C0-\u00FF' \-]/g,'').trim().slice(0,40);if(m){var el=document.getElementById('pname');if(el){el.textContent=m+', ';}}}}catch(e){}})();
+</script>
+<script>
+(function(){try{var a=document.getElementById('langtoggle');if(a&&location.search){a.href=a.getAttribute('href')+location.search;}}catch(e){}})();
+</script>
+</body>
+</html>
